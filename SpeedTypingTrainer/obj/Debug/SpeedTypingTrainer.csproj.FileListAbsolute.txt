@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\bin\Debug\SpeedTypingTrainer.exe.config
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\bin\Debug\SpeedTypingTrainer.exe
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\bin\Debug\SpeedTypingTrainer.pdb
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.Form1.resources
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.Properties.Resources.resources
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.exe
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.pdb
+C:\Users\Admin\Desktop\STT\SpeedTypingTrainer\obj\Debug\SpeedTypingTrainer.exe.config
